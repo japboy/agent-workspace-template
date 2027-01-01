@@ -1,4 +1,4 @@
-_min_copier_version: "9.19.1"
+_min_copier_version: "9.19.3"
 _subdirectory: template
 _preserve_symlinks: true
 
@@ -10,10 +10,10 @@ project_version:
 tool_versions:
   type: yaml
   default:
-    python: "3.15.2"
-    uv: "0.13.10"
-    nodejs: "26.13.1"
-    pnpm: "12.24.0"
+    python: "3.15.3"
+    uv: "0.14.0"
+    nodejs: "26.15.1"
+    pnpm: "12.31.0"
   when: false
 
 _tasks:
